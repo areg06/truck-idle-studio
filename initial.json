@@ -44,5 +44,16 @@
       }
     ],
     "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/7",
+    "number": 7,
+    "title": "Deliver the native cargo yard and loading cycle",
+    "labels": [
+      {
+        "name": "In review"
+      }
+    ],
+    "state": "closed"
   }
 ]
