@@ -1,12 +1,12 @@
 # Truck Idle studio
 
-**Truck Idle 1.2 introduces Dispatch Radio.** Deliver one load to hear two offers. Accept a job and its freight arrives on the next departure. Haul jobs count deliveries, scan jobs need a scan during loading, and express jobs count expedited loads when they reach their destination. [Gameplay and screenshots](https://areg06.github.io/truck-idle-studio/#captures)
+**Truck Idle 1.4 opens Bay 02 inside the existing freight yard.** Deliver three loads and take charge of the fork crew. Upgrade the station where freight waits. Release partial trailers or earn a consolidation bonus for full loads. Freight unlocks include refrigerated trailers and oversized machinery on low-loaders. [Watch Bay 02](https://areg06.github.io/truck-idle-studio/#captures) · [Design references](yard-design.md)
 
-Bicycles and flower crates are available immediately. Four more cargo licenses unlock as you finish jobs. Each cargo has a waybill stamp for hauling, scanning, and express delivery, for a collection of 18. Repeat contracts continue to pay bonuses after the stamp is earned.
+The Dispatch Radio still offers haul, scan and express jobs. Six freight licenses carry 18 collectible waybill stamps.
 
 ## Play on Mac
 
-Download the simulator archive from the release, unzip it, and drag TruckIdle.app onto an iPhone running iOS 17 or later in Xcode’s Simulator on a Mac with Xcode. [Download Truck Idle 1.2](https://github.com/areg06/truck-idle-studio/releases/tag/native-ios-v1.2)
+Download the simulator archive from the release, unzip it, and drag TruckIdle.app onto an iPhone running iOS 17 or later in Xcode’s Simulator on a Mac with Xcode. [Download Truck Idle 1.4](https://github.com/areg06/truck-idle-studio/releases/tag/native-ios-v1.4)
 
 ## Studio board
 

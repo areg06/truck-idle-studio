@@ -3,64 +3,80 @@
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/1",
     "number": 1,
     "title": "Truck Idle \u00b7 first playable shift",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/2",
     "number": 2,
     "title": "Design the opening freight shift",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/3",
     "number": 3,
     "title": "Review the first playable design",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/4",
     "number": 4,
     "title": "Implement the freight simulation",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/5",
     "number": 5,
     "title": "Playtest the dispatch and return journey",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/6",
     "number": 6,
     "title": "Ship the native iPhone edition",
+    "state": "closed",
+    "state_reason": "completed",
     "labels": [
       {
         "name": "In progress"
       }
-    ],
-    "state": "closed"
+    ]
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/7",
     "number": 7,
     "title": "Deliver the native cargo yard and loading cycle",
+    "state": "closed",
+    "state_reason": "completed",
     "labels": [
       {
         "name": "In review"
       }
-    ],
-    "state": "closed"
+    ]
   },
   {
     "html_url": "https://github.com/areg06/truck-idle-studio/issues/8",
     "number": 8,
     "title": "Add radio contracts, freight discoveries and collectible waybills",
-    "labels": [],
-    "state": "closed"
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/10",
+    "number": 10,
+    "title": "Operate Bay 02 inside the truck terminal",
+    "state": "closed",
+    "state_reason": "completed",
+    "labels": []
   }
 ]

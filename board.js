@@ -19,7 +19,10 @@ function element(tag, className, content) {
 
 function render(issues) {
   const groups = columns.map(() => []);
-  for (const issue of issues) groups[lane(issue)].push(issue);
+  for (const issue of issues) {
+    if (issue.state_reason === "not_planned") continue;
+    groups[lane(issue)].push(issue);
+  }
   const board = document.getElementById("board");
   board.replaceChildren();
   for (const [index, title] of columns.entries()) {
