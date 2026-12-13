@@ -77,3 +77,7 @@ h2 {font-size:23px;letter-spacing:-.04em;margin:0 0 3px}
   .screen-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
   .motion video { width: calc(100% - 6px); max-width: none; height: auto; margin-top: 5px; }
 }
+
+.game-heading {display:flex;align-items:center;gap:clamp(10px,1.25vw,20px);margin:14px 0 16px}
+.game-heading h1 {margin:0}
+.game-heading img {width:clamp(42px,5vw,72px);height:auto;border-radius:21%;flex-shrink:0}

@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#181c1a">
-  <meta name="description" content="Truck Idle for iPhone. See the native game in action and follow production.">
+  <meta name="description" content="Truck Idle for iPhone. See the native game in action, download the Mac simulator build, and follow production.">
   <title>Truck Idle · Westline Freight Co.</title>
-  <link rel="icon" href="mark.svg">
+  <link rel="icon" type="image/png" href="captures/app-icon.png">
+  <link rel="apple-touch-icon" href="captures/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,12 +23,16 @@
     <div class="art" aria-hidden="true"></div>
     <div class="intro">
       <p>iPHONE EDITION</p>
-      <h1 id="game-title">Truck Idle</h1>
+      <div class="game-heading"><img src="captures/app-icon.png" width="64" height="64" alt=""><h1 id="game-title">Truck Idle</h1></div>
       <p class="description">Dispatch a longnose rig across the Southwest. Boost your haul, upgrade the truck, and unlock new routes as the miles add up.</p>
       <div class="game-links">
-        <a class="new" href="#captures">See game screens <span aria-hidden="true">↓</span></a>
-        <a class="secondary" href="https://github.com/areg06/truck-idle-studio/issues/6">Follow the native build</a>
+        <a class="new" href="https://github.com/areg06/truck-idle-studio/releases/download/native-ios-v1.0/Truck-Idle-iPhone-Simulator.zip">Download for iPhone Simulator <span aria-hidden="true">↓</span></a>
+        <a class="secondary" href="#captures">See game screens</a>
       </div>
+      <details class="installation">
+        <summary>Run on Mac with Xcode</summary>
+        <p>On an Apple silicon Mac with Xcode, open an iPhone simulator running iOS 17 or later. Unzip the download, drag TruckIdle.app onto the simulator, then tap Truck Idle.</p>
+      </details>
     </div>
   </section>
 
