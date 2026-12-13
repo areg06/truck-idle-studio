@@ -1,7 +1,9 @@
-# Truck Idle studio board
+# Truck Idle studio
 
-[Open the production board](https://areg06.github.io/truck-idle-studio/) · [Submit a task](https://github.com/areg06/truck-idle-studio/issues/new?template=task.yml)
+[Native game and production board](https://areg06.github.io/truck-idle-studio/) · [Submit a task](https://github.com/areg06/truck-idle-studio/issues/new?template=task.yml)
 
-Each card opens a GitHub issue. A new issue enters **To do**. Assign the **In progress** or **In review** label to move it across the board. Close the issue to move it to **Done**. The board reads GitHub Issues when opened or refocused.
+The Pages site presents the native iPhone game and its original-resolution simulator captures.
 
-The first five cards record the completed first-playable production tickets. Tasks submitted here enter the GitHub backlog for the director to review.
+Each board card opens a GitHub issue. New tasks enter **To do**. The **In progress** and **In review** labels move work through the board. Closing an issue moves it to **Done**. The board reads GitHub Issues when opened or refocused and includes a saved snapshot for GitHub API outages.
+
+The first five production tickets cover the browser prototype. [The native production milestone](https://github.com/areg06/truck-idle-studio/issues/6) records the nine studio assignments for the iPhone edition.

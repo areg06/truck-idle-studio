@@ -1,1 +1,48 @@
-[{"number": 1, "title": "Truck Idle · first playable shift", "html_url": "https://github.com/areg06/truck-idle-studio/issues/1", "state": "closed", "labels": []}, {"number": 2, "title": "Design the opening freight shift", "html_url": "https://github.com/areg06/truck-idle-studio/issues/2", "state": "closed", "labels": []}, {"number": 3, "title": "Review the first playable design", "html_url": "https://github.com/areg06/truck-idle-studio/issues/3", "state": "closed", "labels": []}, {"number": 4, "title": "Implement the freight simulation", "html_url": "https://github.com/areg06/truck-idle-studio/issues/4", "state": "closed", "labels": []}, {"number": 5, "title": "Playtest the dispatch and return journey", "html_url": "https://github.com/areg06/truck-idle-studio/issues/5", "state": "closed", "labels": []}]
+[
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/1",
+    "number": 1,
+    "title": "Truck Idle \u00b7 first playable shift",
+    "labels": [],
+    "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/2",
+    "number": 2,
+    "title": "Design the opening freight shift",
+    "labels": [],
+    "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/3",
+    "number": 3,
+    "title": "Review the first playable design",
+    "labels": [],
+    "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/4",
+    "number": 4,
+    "title": "Implement the freight simulation",
+    "labels": [],
+    "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/5",
+    "number": 5,
+    "title": "Playtest the dispatch and return journey",
+    "labels": [],
+    "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/6",
+    "number": 6,
+    "title": "Ship the native iPhone edition",
+    "labels": [
+      {
+        "name": "In progress"
+      }
+    ],
+    "state": "open"
+  }
+]
