@@ -1,6 +1,6 @@
 # Truck Idle studio
 
-**Truck Idle 1.4 opens Bay 02 inside the existing freight yard.** Deliver three loads and take charge of the fork crew. Upgrade the station where freight waits. Release partial trailers or earn a consolidation bonus for full loads. Freight unlocks include refrigerated trailers and oversized machinery on low-loaders. [Watch Bay 02](https://areg06.github.io/truck-idle-studio/#captures) · [Design references](yard-design.md)
+**Truck Idle 1.4 opens Bay 02 inside the existing freight yard.** Deliver three loads and take charge of the fork crew. Upgrade the station where freight waits. Release partial trailers or earn a consolidation bonus for full loads. Freight unlocks include refrigerated trailers and oversized machinery on low-loaders. [Watch Bay 02](https://areg06.github.io/truck-idle-studio/#captures) · [Download the 24-second recording](https://github.com/areg06/truck-idle-studio/releases/download/native-ios-v1.4/bay-preview.mp4) · [Design references](yard-design.md)
 
 The Dispatch Radio still offers haul, scan and express jobs. Six freight licenses carry 18 collectible waybill stamps.
 
