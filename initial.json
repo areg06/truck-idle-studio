@@ -55,5 +55,16 @@
       }
     ],
     "state": "closed"
+  },
+  {
+    "html_url": "https://github.com/areg06/truck-idle-studio/issues/8",
+    "number": 8,
+    "title": "Add radio contracts, freight discoveries and collectible waybills",
+    "labels": [
+      {
+        "name": "In review"
+      }
+    ],
+    "state": "open"
   }
 ]
