@@ -21,7 +21,7 @@ h1 {font-size:clamp(56px,6.8vw,104px);letter-spacing:-.065em;line-height:.98;mar
   inset:0 0 0 39%;
   display:grid;
   place-items:center;
-  background:linear-gradient(90deg,#222922,rgba(34,41,34,.46) 40%,rgba(25,31,26,.40)),url(captures/yard-scene.jpg) center/cover;
+  background:linear-gradient(90deg,#222922,rgba(34,41,34,.46) 40%,rgba(25,31,26,.40)),url(captures/quarry-scene.jpg) center/cover;
 }
 .art a {
   display:block;
@@ -74,7 +74,7 @@ h2 {font-size:23px;letter-spacing:-.04em;margin:0 0 3px}
   .board{grid-template-columns:1fr}.column{min-height:unset}
   main{padding:0 13px 28px}header{height:59px}header nav{gap:10px}header a{font-size:12px}header div{gap:6px;font-size:9px;letter-spacing:0}header img{width:33px}
   .hero{align-items:flex-end;padding-top:204px}.intro{max-width:none;padding:22px;width:100%}.intro h1{font-size:58px}
-  .art{inset:0 0 auto;height:204px;background:linear-gradient(to top,#222922,rgba(34,41,34,.28) 42%),url(captures/yard-scene.jpg) center 46%/cover}
+  .art{inset:0 0 auto;height:204px;background:linear-gradient(to top,#222922,rgba(34,41,34,.28) 42%),url(captures/quarry-scene.jpg) center 46%/cover}
   .art a{height:188px;margin-left:0}
   .game-links{margin-top:18px}.captures{margin-top:24px}.screen-grid{gap:6px}
   figure a{padding:5px 3px 0}figure img{height:auto;width:100%}figcaption{font-size:11px;padding:8px 0;text-align:center}
