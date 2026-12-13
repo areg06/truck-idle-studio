@@ -27,7 +27,7 @@ h1 {font-size:clamp(56px,6.8vw,104px);letter-spacing:-.065em;line-height:.98;mar
 .captures {margin:34px 0 0}
 .section-title {display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .section-title span,#summary {font:12px ui-monospace,monospace;color:var(--muted)}
-.screen-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.screen-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 figure {display:flex;flex-direction:column;align-items:center;margin:0;background:#232a25;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 figure a {display:flex;justify-content:center;width:100%;padding:16px 10px 0}
 figure img {display:block;height:clamp(216px,24vw,335px);width:auto;max-width:100%;object-fit:contain;border-radius:5px}
@@ -60,4 +60,20 @@ h2 {font-size:23px;letter-spacing:-.04em;margin:0 0 3px}
   .game-links{margin-top:18px}.captures{margin-top:24px}.screen-grid{gap:6px}
   figure a{padding:5px 3px 0}figure img{height:auto;width:100%}figcaption{font-size:11px;padding:8px 0;text-align:center}
   .bar{margin:22px 0 14px}.section-title{gap:5px}.section-title span{font-size:11px}
+}
+
+.motion video {
+  display: block;
+  width: auto;
+  max-width: calc(100% - 20px);
+  height: clamp(216px,24vw,335px);
+  aspect-ratio: 720 / 1562;
+  object-fit: contain;
+  margin-top: 16px;
+  border-radius: 5px;
+  background: #141815;
+}
+@media (max-width: 650px) {
+  .screen-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  .motion video { width: calc(100% - 6px); max-width: none; height: auto; margin-top: 5px; }
 }
