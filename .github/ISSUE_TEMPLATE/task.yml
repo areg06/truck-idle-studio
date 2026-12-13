@@ -1,0 +1,10 @@
+name: Studio task
+description: Request a change to Truck Idle
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What should change?
+      description: Describe the experience you want the player to have.
+    validations:
+      required: true
